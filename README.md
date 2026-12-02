@@ -1,5 +1,18 @@
 # 🔐 Hash Generator v2.0
 
+## File integrity checks
+
+Use Python 3.11 or later to calculate SHA-256 without loading the whole file into memory.
+
+```powershell
+python checksum.py installer.exe
+python checksum.py installer.exe --check EXPECTED_SHA256
+```
+
+Run `python checksum.py` without arguments to open the main menu.
+
+Replace `EXPECTED_SHA256` with the 64-digit digest supplied by a trusted publisher. A mismatch exits with status 1. The digest checks file contents against the expected value. Publisher identity requires separate signature verification.
+
 A colorful Python Command-Line Interface (CLI) application that generates cryptographic hashes using multiple hashing algorithms. Built as a cybersecurity learning project with an interactive interface, animations, progress bars, and report generation.
 
 ---
